@@ -14,7 +14,7 @@ void main()
     {
         scanf("%d", &arr[i]);
     }
-
+    
     do
     {
         printf("\n--- ARRAY OPERATIONS ---\n");
